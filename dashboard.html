@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Dashboard GamerZone</title>
+    <link rel="stylesheet" href="./css/dashboard.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="./js/dashboard.js" defer></script>
+</head>
+
+<body>
+
+    <header class="glass-header">
+        <div>
+            <h2 class="logo">Gamer<span>Zone</span> Dashboard</h2>
+            <small id="userInfo"></small>
+        </div>
+        <button class="btn-close" onclick="logout()">Cerrar sesión</button>
+    </header>
+
+
+    <div class="dashboard-container">
+
+        <aside class="dashboard-sidebar">
+            <h3>Panel</h3>
+            <ul class="dashboard-menu">
+                <li class="active" onclick="showSection('users')">
+                    <i class="fa-solid fa-users"></i> Lista Colaboradores
+                </li>
+                <li onclick="showSection('products')">
+                    <i class="fa-solid fa-box"></i> Productos
+                </li>
+            </ul>
+        </aside>
+
+        <main class="dashboard-content">
+
+            <section id="users">
+                <h1>Colaboradores</h1>
+                <button class="btn-primary" onclick="openUserModal()">+ Nuevo Usuario</button>
+
+                <table class="crud-table">
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Email</th>
+                            <th>Rol</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="userTable"></tbody>
+                </table>
+            </section>
+
+            <section id="products" style="display:none;">
+                <h1>Productos</h1>
+                <button class="btn-primary" id="btnNewUser" onclick="openUserModal()">
+                    + Nuevo Usuario
+                </button>
+
+                <table class="crud-table">
+                    <thead>
+                        <tr>
+                            <th>Imagen</th>
+                            <th>Id</th>
+                            <th>Nombre</th>
+                            <th>Precio</th>
+                            <th>Stock</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="productTable"></tbody>
+                </table>
+            </section>
+
+        </main>
+    </div>
+
+    <div class="modal" id="userModal">
+        <div class="modal-content">
+            <h3>Usuario</h3>
+            <input id="uName" placeholder="Nombre">
+            <input id="uEmail" placeholder="Email">
+            <select id="uRole">
+                <option>Admin</option>
+                <option>Editor</option>
+                <option>Usuario</option>
+            </select>
+            <button class="btn-primary" onclick="saveUser()">Guardar</button>
+            <button class="btn-secondary" onclick="closeModals()">Cancelar</button>
+        </div>
+    </div>
+
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <h3>Producto</h3>
+            <input id="productImg" type="file" accept=".png">
+
+            <input id="productName" placeholder="Nombre del producto">
+            <input id="productPrice" type="number" placeholder="Precio">
+            <input id="productStock" type="text" placeholder="Stock del producto">
+            <button class="btn-primary" onclick="saveProduct()">Guardar</button>
+            <button class="btn-secondary" onclick="closeModals()">Cancelar</button>
+        </div>
+    </div>
+
+    <div class="modal" id="detailsModal">
+        <div class="modal-content">
+            <h3 id="detailsTitle"></h3>
+            <div id="detailsBody"></div>
+            <button class="btn-secondary" onclick="closeDetails()">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+
+    <script>
+        const user = JSON.parse(localStorage.getItem("sessionUser"));
+        if (!user || user.role !== "admin") {
+            window.location.href = "./login.html";
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,254 @@
+/* Reset y box-sizing global */
+* {
+  box-sizing: border-box; /* Incluye padding y border dentro del ancho y alto de los elementos */
+}
+
+/* Estilos base del body */
+body {
+  margin: 0; /* Elimina el margen por defecto */
+  font-family: 'Inter', sans-serif; /* Fuente principal */
+  background-color: #0a0114; /* Fondo oscuro de la página */
+  color: rgba(255, 255, 255, 0.85); /* Color de texto principal */
+}
+
+/* Estilos para enlaces */
+a {
+  color: #ff9a2f; /* Color naranja para enlaces */
+  text-decoration: none; /* Sin subrayado */
+}
+
+/* Layout principal */
+.container {
+  display: flex; /* Contenedor flexible para sidebar + contenido */
+  min-height: 100vh; /* Ocupa toda la altura de la ventana */
+  gap: 20px; /* Espacio entre sidebar y contenido */
+  padding: 20px; /* Espacio interno */
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px; /* Ancho fijo */
+  background: linear-gradient(
+    180deg,
+    rgba(90, 20, 120, 0.75),
+    rgba(30, 10, 60, 0.85)
+  ); /* Degradado de fondo */
+  border-radius: 18px; /* Bordes redondeados */
+  padding: 20px; /* Espaciado interno */
+  flex-shrink: 0; /* No se encoge en el flex container */
+  position: sticky; /* Sidebar fijo al hacer scroll */
+  top: 63px; /* Separación superior */
+  align-self: flex-start; /* Alineación vertical al inicio */
+
+  backdrop-filter: blur(16px); /* Efecto de desenfoque de fondo */
+  border: 1px solid rgba(255, 255, 255, 0.12); /* Borde translúcido */
+  box-shadow: /* Sombras externas e internas */
+    0 0 25px rgba(130, 35, 207, 0.45),
+    inset 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+.sidebar {
+  position: sticky;
+  top: 30px;
+  transform: translateY(33px);
+}
+
+.sidebar {
+  position: sticky;
+  top: 96px; /* alto real del header */
+}
+
+/* Títulos del sidebar */
+.sidebar h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Input de búsqueda */
+.sidebar input[type="text"] {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 20px;
+  font-size: 14px;
+  background-color: rgba(30, 10, 60, 0.9);
+  color: #ffffff;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.6); /* Sombra interna */
+}
+
+/* Lista de categorías y subcategorías */
+.sidebar ul {
+  list-style: none; /* Sin viñetas */
+  padding-left: 0;
+  margin: 0 0 20px 0;
+}
+
+.sidebar ul li {
+  margin-bottom: 10px;
+  cursor: pointer; /* Cambio de cursor al pasar por encima */
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Espacio entre icono y texto si hubiera */
+  color: rgba(255, 255, 255, 0.75);
+  transition: color 0.2s; /* Animación suave en hover */
+}
+
+/* Estado activo o hover en categorías */
+.sidebar ul li.active,
+.sidebar ul li:hover {
+  color: #ff9a2f;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(255, 154, 47, 0.7);
+}
+
+/* Contenido principal */
+.main-content {
+  flex: 1; /* Ocupa todo el espacio restante */
+  display: flex;
+  flex-direction: column; /* Secciones apiladas verticalmente */
+  gap: 50px; /* Espacio entre secciones */
+  overflow-x: hidden; /* Evita scroll horizontal */
+}
+
+/* Cada sección (Videojuegos, Consolas, etc.) */
+.content {
+  background: linear-gradient(
+    180deg,
+    rgba(90, 20, 120, 0.65),
+    rgba(30, 10, 60, 0.9)
+  );
+  border-radius: 22px;
+  padding: 20px;
+
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 0 35px rgba(130, 35, 207, 0.45),
+    inset 0 0 25px rgba(255, 255, 255, 0.05);
+}
+
+/* Header de cada sección (titulo + select) */
+.content-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.content-header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 0 15px rgba(155, 59, 203, 0.8);
+}
+
+.content-header p {
+  margin: 0 15px 0 0;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+}
+
+.content-header select {
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  background-color: rgba(30, 10, 60, 0.9);
+  color: #ffffff;
+  cursor: pointer;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.6);
+}
+
+/* Grid de productos */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Columnas adaptables */
+  gap: 20px; /* Espacio entre tarjetas */
+}
+
+/* Tarjetas de productos */
+.card {
+  background: linear-gradient(
+    180deg,
+    rgba(90, 20, 120, 0.7),
+    rgba(30, 10, 60, 0.9)
+  );
+  border-radius: 22px;
+  padding: 15px;
+  color: #ffffff;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: flex-start;
+
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  box-shadow:
+    0 0 25px rgba(130, 35, 207, 0.4),
+    inset 0 0 20px rgba(255, 255, 255, 0.05);
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease; /* Animación suave al hover */
+}
+
+/* Hover de la tarjeta */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    0 0 35px rgba(255, 138, 31, 0.7),
+    inset 0 0 25px rgba(255, 255, 255, 0.08);
+}
+
+/* Imagen de la tarjeta */
+.card img {
+  max-width: 100%;
+  border-radius: 16px;
+  margin-bottom: 16px;
+  object-fit: contain;
+  background: rgba(0, 0, 0, 0.25);
+  height: 180px;
+  width: 100%;
+  object-position: center;
+}
+
+/* Nombre del producto */
+.card h3 {
+  margin: 0 0 8px 0;
+  font-weight: 700;
+}
+
+/* Precio del producto */
+.price {
+  color: #ff9a2f;
+  font-weight: 700;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+  text-shadow: 0 0 10px rgba(255, 154, 47, 0.6);
+}
+
+/* Botón de la tarjeta */
+.card button {
+  background: linear-gradient(180deg, #ff9a2f, #ff7b00);
+  border: none;
+  padding: 8px 15px;
+  border-radius: 14px;
+  color: #000;
+  cursor: pointer;
+  font-weight: 700;
+  width: 100%;
+  margin-top: auto;
+
+  box-shadow: 0 6px 18px rgba(255, 130, 0, 0.6);
+}
+
+/* Hover del botón */
+.card button:hover {
+  filter: brightness(1.05); /* Aumenta brillo al pasar el cursor */
+}

@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GamerZone / aboutUs</title>
+    <!--<link rel="icon" type="image/png" href="./img/Gemini_Generated_Image_sv39e9sv39e9sv39 (1).png">-->
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/script.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+    <header class="glass-header">
+        <nav class="nav">
+            <div class="logo">
+                <svg class="logo-svg" viewBox="0 0 220 50" aria-label="GamerZone Logo">
+                    <defs>
+                        <linearGradient id="gamerGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" />
+                            <stop offset="100%" />
+                        </linearGradient>
+
+                        <filter id="neonGlow" x="-50%" y="-50%" width="200%" height="200%">
+                            <feGaussianBlur stdDeviation="3" result="blur" />
+                            <feMerge>
+                                <feMergeNode in="blur" />
+                                <feMergeNode in="SourceGraphic" />
+                            </feMerge>
+                        </filter>
+                    </defs>
+
+                    <a href="./index.html">
+                        <text x="0" y="35" class="logo-text">
+                            Gamer
+                            <tspan class="logo-zone">Zone</tspan>
+                        </text>
+                    </a>
+                </svg>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./product.html">Productos</a></li>
+                <li><a href="./about_us.html">Sobre Nosotros</a></li>
+            </ul>
+
+            <div class="user-area" id="userArea">
+                <span class="user-name" id="userName"></span>
+                <button class="login-btn" id="authBtn">Login</button>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-video">
+            <video autoplay muted loop playsinline>
+                <source src="./img/vid/sobreNosotros.mp4" type="video/mp4" />
+                Tu navegador no soporta video HTML5
+            </video>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <h1>Somos <span>GamerZone</span></h1>
+                <p>Pasión, tecnología y rendimiento para verdaderos gamers</p>
+            </div>
+        </section>
+
+        <section>
+            <div id="NuestraHistoria"></div>
+        </section>
+
+        <section class="about-section">
+            <div class="about-container">
+
+                <div class="about-text">
+                    <h2>Nuestra <span>Historia</span></h2>
+
+                    <p>
+                        GamerZone nació del amor por los videojuegos y la tecnología.
+                        Somos una empresa creada por gamers, para gamers, con el objetivo
+                        de ofrecer equipamiento de alto rendimiento, diseño premium y
+                        tecnología de última generación.
+                    </p>
+
+                    <p>
+                        Creemos que cada partida es una experiencia única, por eso
+                        seleccionamos productos que elevan tu nivel competitivo y
+                        transforman tu setup en una verdadera zona gamer.
+                    </p>
+
+                    <ul class="about-list">
+                        <li>🔥 Más de 5 años impulsando setups gamers</li>
+                        <li>🎯 Enfoque en calidad y rendimiento</li>
+                        <li>💜 Comunidad gamer como prioridad</li>
+                        <li>🚀 Innovación constante</li>
+                    </ul>
+                </div>
+
+                <div class="about-image">
+                    <img src="./img/sobreNosotros.jpg" alt="Equipo GamerZone" />
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <div id="destino"></div>
+        </section>
+
+        <section class="products-section">
+            <h2 class="section-title">Nuestros <span>Valores</span></h2>
+
+            <div class="products-grid">
+
+                <div class="product-card">
+                    <h3>⚡ Rendimiento</h3>
+                    <p>
+                        En GamerZone entendemos que el rendimiento lo es todo.
+                        Seleccionamos y desarrollamos productos que responden con
+                        precisión, velocidad y estabilidad incluso en las partidas
+                        más exigentes. Cada periférico está pensado para acompañarte
+                        en momentos decisivos.
+                    </p>
+                </div>
+
+                <div class="product-card">
+                    <h3>🎨 Diseño & Estilo</h3>
+                    <p>
+                        El setup gamer también es identidad. Combinamos estética
+                        moderna, iluminación RGB y acabados premium para que tu
+                        espacio refleje tu personalidad gamer sin sacrificar
+                        funcionalidad ni comodidad.
+                    </p>
+                </div>
+
+                <div class="product-card">
+                    <h3>🛠️ Soporte Especializado</h3>
+                    <p>
+                        No solo vendemos productos, construimos confianza.
+                        Nuestro equipo ofrece asesoría especializada, soporte técnico
+                        y acompañamiento antes, durante y después de cada compra,
+                        asegurando una experiencia completa y sin complicaciones.
+                    </p>
+                </div>
+
+                <div class="product-card">
+                    <h3>🚀 Innovación Constante</h3>
+                    <p>
+                        La tecnología avanza y nosotros avanzamos con ella.
+                        Nos mantenemos a la vanguardia en tendencias gamer,
+                        hardware de última generación y soluciones pensadas
+                        para el futuro del gaming competitivo y casual.
+                    </p>
+                </div>
+
+                <div class="product-card">
+                    <h3>🤝 Comunidad Gamer</h3>
+                    <p>
+                        GamerZone nace y crece junto a su comunidad.
+                        Apoyamos creadores, jugadores y equipos emergentes,
+                        creando un espacio donde todos los gamers se sienten
+                        parte de algo más grande que una simple tienda.
+                    </p>
+                </div>
+
+                <div class="product-card">
+                    <h3>🔒 Confianza & Calidad</h3>
+                    <p>
+                        Trabajamos con marcas certificadas y productos de alta
+                        durabilidad. Cada artículo pasa por criterios estrictos
+                        de calidad para garantizar una inversión segura y una
+                        experiencia gamer superior.
+                    </p>
+                </div>
+                <div class="product-card">
+                    <h3>🎯 Compromiso</h3>
+                    <p>
+                        En GamerZone asumimos cada proyecto y cada venta con total
+                        responsabilidad. Nos comprometemos a cumplir lo que prometemos,
+                        ofreciendo productos, tiempos de entrega y atención alineados
+                        con las expectativas de nuestra comunidad gamer.
+                    </p>
+                </div>
+
+                <div class="product-card">
+                    <h3>🌐 Experiencia Integral</h3>
+                    <p>
+                        Buscamos que cada interacción con GamerZone sea memorable.
+                        Desde la navegación en nuestra plataforma hasta el uso final
+                        del producto, trabajamos para ofrecer una experiencia fluida,
+                        intuitiva y pensada 100% para gamers de todos los niveles.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <div id="ubicacion"></div>
+        </section>
+
+        <section class="location-section">
+            <div class="location-container">
+                <div class="location-info">
+                    <h2>Nuestra <span>Ubicación</span></h2>
+
+                    <p>
+                        GamerZone se encuentra en el corazón de Medellín, una ciudad
+                        vibrante llena de tecnología, innovación y cultura gamer.
+                    </p>
+
+                    <p>
+                        Visítanos y vive la experiencia completa con nuestros productos,
+                        asesoría especializada y ambiente 100% gamer.
+                    </p>
+
+                    <ul class="location-list">
+                        <li>📍 Medellín, Colombia</li>
+                        <li>🕒 Lunes a Sábado - 9:00 AM a 7:00 PM</li>
+                        <li>🎮 Zona demo gamer</li>
+                    </ul>
+                </div>
+
+                <div class="location-map">
+                    <iframe src="https://www.google.com/maps?q=Medellín%20Colombia&output=embed" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <aside id="sidebar" class="sidebar">
+            <h3>Categorías</h3>
+
+            <ul class="category-list">
+                <li>
+                    <input type="checkbox" /><a href="#NuestraHistoria">Nuestra Historia</a>
+                </li>
+                <li>
+                    <input type="checkbox" /><a href="#destino">Nuestros Valores</a>
+                </li>
+                <li>
+                    <input type="checkbox" /><a href="#ubicacion">Nuestra Ubicacion</a>
+                </li>
+                <li><input type="checkbox" /><a href="#footer">Nuestras Redes</a></li>
+            </ul>
+
+            <button class="shipping-btn">
+                🚚 Envío gratis en compras mayores a $50
+            </button>
+        </aside>
+
+        <div id="sidebarToggle" class="sidebar-toggle">
+            <samp class="contentn-sidebar-toggle">🎮</samp>
+        </div>
+
+        <a href="https://wa.me/573022701843" target="_blank" class="whatsapp-float">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+        </a>
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>Gamer<span>Zone</span></h3>
+                <p>
+                    Equipamiento gamer de alto rendimiento para jugadores que buscan
+                    potencia, estilo y tecnología de última generación.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Secciones</h4>
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Productos</a></li>
+                    <li><a href="#">Ofertas</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contacto</h4>
+                <ul>
+                    <li>📍 Medellín, Colombia</li>
+                    <li>📧 contacto@gamerzone.com</li>
+                    <li>📞 +57 300 000 0000</li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h4>Síguenos</h4>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="X">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                    <a href="https://www.youtube.com/" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 GamerZone | Todos los derechos reservados
+        </div>
+    </footer>
+</body>
+
+</html>

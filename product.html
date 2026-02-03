@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Tienda Gamer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/product.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <script src="./js/product.js" defer></script>
+  <script src="./js/script.js" defer></script>
+</head>
+
+<body>
+  <header class="glass-header">
+    <nav class="nav">
+      <div class="logo">
+        <svg class="logo-svg" viewBox="0 0 220 50" aria-label="GamerZone Logo">
+          <defs>
+            <linearGradient id="gamerGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" />
+              <stop offset="100%" />
+            </linearGradient>
+
+            <filter id="neonGlow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="3" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+
+          <a href="./index.html">
+            <text x="0" y="35" class="logo-text">
+              Gamer
+              <tspan class="logo-zone">Zone</tspan>
+            </text>
+          </a>
+        </svg>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="./index.html">Inicio</a></li>
+        <li><a href="./product.html">Productos</a></li>
+        <li><a href="./about_us.html">Sobre Nosotros</a></li>
+      </ul>
+
+      <div class="user-area" id="userArea">
+        <span class="user-name" id="userName"></span>
+        <button class="login-btn" id="authBtn">Login</button>
+      </div>
+
+    </nav>
+  </header>
+  <div class="container"> <!-- Contenedor principal de toda la página -->
+
+    <!-- Sidebar: filtros de categoría y subcategoría -->
+    <aside class="sidebar" style="height: 530px;">
+      <h3>Filtrar</h3>
+      <!-- Buscador de productos -->
+      <input type="text" id="buscador" placeholder="Buscar producto..." />
+
+      <!-- Categorías principales -->
+      <h4>categorias</h4>
+      <ul class="categories">
+        <li class="active" data-category="videojuegos">Videojuegos</li>
+        <li data-category="consolas">Consolas</li>
+        <li data-category="accesorios">Accesorios</li>
+        <li data-category="membresias">Membresías</li>
+      </ul>
+
+      <!-- Subcategorías de cada categoría -->
+      <h4>subcategorias</h4>
+      <!-- Subcategorías Videojuegos -->
+      <ul class="subcategories" data-category="videojuegos">
+        <li>Todos</li>
+        <li>Accion</li>
+        <li>FPS</li>
+        <li>RPG</li>
+        <li>Battle Royale
+        <li>Mova</li>
+        <li>aventura</li>
+        </li>
+      </ul>
+
+      <!-- Subcategorías Consolas (oculto por defecto) -->
+      <ul class="subcategories" data-category="consolas" style="display:none">
+        <li>Todos</li>
+        <li>PS5</li>
+        <li>Xbox Series</li>
+        <li>Nintendo</li>
+      </ul>
+
+      <!-- Subcategorías Accesorios (oculto por defecto) -->
+      <ul class="subcategories" data-category="accesorios" style="display:none">
+        <li>Todos</li>
+        <li>Auriculares</li>
+        <li>Teclados</li>
+        <li>Mouse</li>
+      </ul>
+
+      <!-- Subcategorías Membresías (oculto por defecto) -->
+      <ul class="subcategories" data-category="membresias" style="display:none">
+        <li>Todos</li>
+        <li>Xbox Live</li>
+        <li>PlayStation Plus</li>
+        <li>Nintendo Online</li>
+        <li>steam</li>
+      </ul>
+
+    </aside>
+
+    <!-- Contenido principal: secciones de productos -->
+    <main class="main-content">
+
+      <!-- Sección Videojuegos -->
+      <section class="content" id="videojuegos">
+        <div class="content-header">
+          <div>
+            <h1>Videojuegos</h1>
+            <p>resultados</p>
+          </div>
+          <!-- Select para ordenar los productos -->
+          <select>
+            <option>Ordenar por popularidad</option>
+            <option>Precio menor a mayor</option>
+            <option>Precio mayor a menor</option>
+          </select>
+        </div>
+
+        <!-- Contenedor de tarjetas de productos -->
+        <div class="grid">
+          <!-- Cada tarjeta representa un producto -->
+          <div class="card" data-category="Mova,Todos">
+            <img src="./img/imgProducts/lol.jpeg" alt="League of Legends" />
+            <h3>League of Legends</h3>
+            <div class="price">Gratis</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="accion,Todos">
+            <img src="./img/imgProducts/valorant.jpeg" alt="Valorant" />
+            <h3>Valorant</h3>
+            <div class="price">Gratis</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="accion,Battle Royale,Todos">
+            <img src="./img/imgProducts/fornite.webp" alt="fornite" />
+            <h3>Fortnite</h3>
+            <div class="price">Gratis</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="accion,Todos">
+            <img src="./img/imgProducts/GTA.jpeg" alt="GTA 5" />
+            <h3>GTA 5</h3>
+            <div class="price">$15.69</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="accion,Todos">
+            <img src="./img/imgProducts/halo infinte.webp" alt="HALO INFINTE" />
+            <h3>HALO INFINITE</h3>
+            <div class="price">$20.90</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="aventura,Todos">
+            <img src="./img/imgProducts/tomb raider.jpg" alt="TOMB RAIDER" />
+            <h3>TOMB RAIDER</h3>
+            <div class="price">$9.99</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="aventura,accion,RPG,Todos">
+            <img src="./img/imgProducts/valhalla.jpeg" alt="Assasin creed valhalla" />
+            <h3>Assasin creed valhalla</h3>
+            <div class="price">$23.99</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="accion,rpg,Todos">
+            <img src="./img/imgProducts/GODOFWAR.jpeg" alt="GOD OF WAR" />
+            <h3>GOD OF WAR</h3>
+            <div class="price">$17.89</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="aventura,Todos">
+            <img src="./img/imgProducts/walking.webp" alt="walking dead" />
+            <h3>The Walking Dead</h3>
+            <div class="price">$7.20</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="aventura,RPG,Todos">
+            <img src="./img/imgProducts/Elden_Ring_Portada.webp" alt="ELDEN RING" />
+            <h3>ELDEN RING</h3>
+            <div class="price">$29.99</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="aventura,RPG,Todos">
+            <img src="./img/imgProducts/Monster_Hunter_World_cover_art.jpg" alt="MONSTER HUNTER" />
+            <h3>MONSTER HUNTER</h3>
+            <div class="price">$35.99</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="aventura,Todos">
+            <img src="./img/imgProducts/Legacy.jpeg" alt="HOGWARTS LEGACY" />
+            <h3>Hogwarts Legacy</h3>
+            <div class="price">$24.99</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="accion,fps,Todos">
+            <img src="./img/imgProducts/battle6.jpeg" alt="BATTLEFIELD 6" />
+            <h3>BATTLEFIELD 6</h3>
+            <div class="price">$20.99</div>
+            <button>Ver más</button>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Sección Consolas -->
+      <section class="content">
+        <div class="content-header" id="consolas">
+          <div>
+            <h1>Consolas</h1>
+            <p>resultados</p>
+          </div>
+          <!-- Select de ordenamiento de precios -->
+          <select>
+            <option>Ordenar por popularidad</option>
+            <option>Precio menor a mayor</option>
+            <option>Precio mayor a menor</option>
+          </select>
+        </div>
+
+        <div class="grid">
+          <!-- Tarjetas de consolas -->
+          <div class="card" data-category="PS5,Todos">
+            <img src="./img/imgProducts/PS5PRO.webp" alt="PSP5" />
+            <h3>PlayStation 5</h3>
+            <div class="price">$499.99</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="xbox Series,Todos">
+            <img src="./img/imgProducts/XBOX.webp" alt="XBOX ONE" />
+            <h3>Xbox Series X</h3>
+            <div class="price">$499.99</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="Nintendo,Todos">
+            <img src="./img/imgProducts/SWITCH.webp" alt="NINTENDO SWITCH" />
+            <h3>Nintendo Switch</h3>
+            <div class="price">$299.99</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="Nintendo,Todos">
+            <img src="./img/imgProducts/SWITCH 2.webp" alt="NINTENDO SWITCH 2" />
+            <h3>Nintendo Switch</h3>
+            <div class="price">$299.99</div>
+            <button>Ver más</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección Accesorios -->
+      <section class="content" id="accesorios">
+        <div class="content-header">
+          <div>
+            <h1>Accesorios</h1>
+            <p>resultados</p>
+          </div>
+          <select>
+            <option>Ordenar por popularidad</option>
+            <option>Precio menor a mayor</option>
+            <option>Precio mayor a menor</option>
+          </select>
+        </div>
+
+        <div class="grid">
+          <!-- Tarjetas de accesorios -->
+          <div class="card" data-category="Auriculares,Todos">
+            <img src="./img/imgProducts/audifonos.jpg" alt="audifonos Gamer" />
+            <h3>Auriculares Gamer</h3>
+            <div class="price">$79.99</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="Teclados,Todos">
+            <img src="./img/imgProducts/teclado.jpg" alt="Teclado" />
+            <h3>Teclado Mecánico</h3>
+            <div class="price">$99.99</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="mouse,Todos">
+            <img src="./img/imgProducts/mouse.jpeg" alt="Mouse" />
+            <h3>Mouse Gamer</h3>
+            <div class="price">$49.99</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="mouse,Todos">
+            <img src="./img/imgProducts/alfombrilla.avif" alt="Mouse pad" />
+            <h3>Alfombrilla</h3>
+            <div class="price">$19.99</div>
+            <button>Ver más</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección Membresías -->
+      <section class="content" id="membresias">
+        <div class="content-header">
+          <div>
+            <h1>Membresías</h1>
+            <p>resultados</p>
+          </div>
+          <select>
+            <option>Ordenar por popularidad</option>
+            <option>Precio menor a mayor</option>
+            <option>Precio mayor a menor</option>
+          </select>
+        </div>
+
+        <div class="grid">
+          <!-- Tarjetas de membresías -->
+          <div class="card" data-category="xbox live,Todos">
+            <img src="./img/imgProducts/xbox live.jpeg" alt="xbox live" />
+            <h3>Xbox Live Gold</h3>
+            <div class="price">$59.99</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="playstation plus,Todos">
+            <img src="./img/imgProducts/playstationplus.jpeg" alt="PlayStation plus" />
+            <h3>PlayStation Plus</h3>
+            <div class="price">$49.99</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="Nintendo Online,Todos">
+            <img src="./img/imgProducts/nintendoonline.jpeg" alt="Nintendo Online" />
+            <h3>Nintendo Online</h3>
+            <div class="price">$19.99</div>
+            <button>Ver más</button>
+          </div>
+
+          <div class="card" data-category="steam,Todos">
+            <img src="./img/imgProducts/steam.jpeg" alt="tarjeta steam" />
+            <h3>gif card</h3>
+            <div class="price">$19.99</div>
+            <button>Ver más</button>
+          </div>
+        </div>
+      </section>
+
+      <a href="https://wa.me/573022701843?text=Hola%20👋✨%0ABienvenido%20a%20*GamerZone*%20🎮🔥%0A%0ASomos%20una%20tienda%20especializada%20en%20equipamiento%20gamer%20de%20alto%20rendimiento.%0ANos%20encanta%20ayudarte%20a%20encontrar%20el%20setup%20perfecto%20para%20tu%20estilo%20de%20juego%20🚀%0A%0APor%20favor%20escribe%20el%20número%20de%20la%20opción%20que%20deseas:%0A%0A1️⃣%20Ver%20productos%0A2️⃣%20Salir%0A%0A¡Estamos%20atentos%20para%20ayudarte!%20💚"
+        target="_blank" class="whatsapp-float">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+      </a>
+
+    </main>
+  </div>
+</body>
+
+</html>

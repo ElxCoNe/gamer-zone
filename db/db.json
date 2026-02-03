@@ -1,0 +1,47 @@
+{
+  "user": [
+    {
+      "name": "camilo",
+      "lastname": "hernandez",
+      "phone": "312 2100141",
+      "email": "jchernandez10ocm@gmail.com",
+      "password": "juan1257",
+      "id": "1"
+    },
+    {
+      "id": "9db0",
+      "name": "juanda",
+      "lastname": "garcia",
+      "phone": "85791364",
+      "email": "juanda@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "6309",
+      "name": "juanda",
+      "lastname": "garcia",
+      "phone": "85791364",
+      "email": "jgarciada1@cesde.net",
+      "password": "123"
+    },
+    {
+      "id": "b624",
+      "name": "keviyyyyy",
+      "lastname": "nice",
+      "phone": "123423423423",
+      "email": "kevin@gmail.com",
+      "password": "123",
+      "role": "Usuario"
+    },
+    {
+      "id": "4435",
+      "name": "brias",
+      "lastname": "nice",
+      "phone": "85791364",
+      "email": "briam@gmail.com",
+      "password": "123",
+      "role": "Usuario"
+    }
+  ],
+  "product": []
+}
